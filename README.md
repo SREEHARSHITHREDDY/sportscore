@@ -71,3 +71,7 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for de
 ## Author
 
 Choudavaram Sree Harshith Reddy — B.Tech CSE (AIML), Woxsen University
+
+## Contact
+
+*(Add preferred contact method here — e.g. email, GitHub issues, LinkedIn)*
