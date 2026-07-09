@@ -12,6 +12,7 @@ SportScore lets users book sessions with coaches or players based on sport, avai
 - **Backend:** Spring Boot (Java)
 - **Database:** *TBD (e.g. PostgreSQL / MySQL)*
 - **Auth:** *TBD (e.g. Firebase Auth / JWT)*
+- **State management (Flutter):** *TBD — not yet decided, don't add a library without flagging it first*
 - **Other:** Firebase (initialization/config in progress)
 
 ## Features (Planned / In Progress)
@@ -29,12 +30,15 @@ SportScore lets users book sessions with coaches or players based on sport, avai
 
 ## Getting Started
 
+> ⚠️ `frontend/` and `backend/` aren't scaffolded in the repo yet. The steps below reflect the intended setup once they land — not something you can run today.
+
 ### Prerequisites
 - Flutter SDK (latest stable)
 - JDK 17+
 - *(Add DB/setup instructions here as they're finalized)*
+- Firebase config files (`google-services.json` / `GoogleService-Info.plist`) — not checked into the repo; get these from the project owner once Firebase setup is finalized
 
-### Setup
+### Setup (planned)
 ```bash
 git clone <repo-url>
 cd sportscore
@@ -47,12 +51,18 @@ cd ../backend
 ./mvnw spring-boot:run
 ```
 
-## Folder Structure
+## Folder Structure (planned)
 sportscore/
 ├── frontend/     # Flutter app
 ├── backend/      # Spring Boot API
 ├── CLAUDE.md     # AI assistant conventions
 └── README.md
+
+Currently in the repo: `CLAUDE.md`, `README.md`, `LICENSE`, `.gitignore`. `frontend/` and `backend/` will be added as the code is scaffolded.
+
+## Contributing
+
+Commits follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) (`type(scope): description`). See [CLAUDE.md](CLAUDE.md) for full conventions and layered-architecture guidelines.
 
 ## License
 
