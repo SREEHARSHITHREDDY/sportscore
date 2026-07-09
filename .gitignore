@@ -1,0 +1,50 @@
+# ---- Flutter / Dart ----
+**/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+*.g.dart
+*.freezed.dart
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+ios/.symlinks/
+android/.gradle/
+android/local.properties
+android/key.properties
+*.iml
+*.jks
+
+# ---- Java / Spring Boot ----
+target/
+*.class
+*.jar
+*.war
+!gradle/wrapper/gradle-wrapper.jar
+.gradle/
+build/
+HELP.md
+
+# ---- Environment / Secrets ----
+.env
+.env.local
+*.properties
+!application.properties.example
+google-services.json
+GoogleService-Info.plist
+firebase-config.json
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Claude Code ----
+.claude/settings.local.json
